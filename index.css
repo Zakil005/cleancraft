@@ -1,0 +1,885 @@
+/* RESET DAN FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* TOMBOL UMUM */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #4CAF50; /* Hijau */
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #333;
+    border: 2px solid #ccc;
+}
+
+.btn-secondary:hover {
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+.header {
+    background: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logo */
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em; 
+    font-weight: 700;
+    color: #333;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-right: 25px; /* Jarak antar item menu */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555; /* Warna teks tautan */
+    font-weight: 500;
+    transition: color 0.3s ease; /* Transisi warna yang halus */
+}
+
+.nav-links a:hover {
+    color: #4CAF50; /* Warna hijau saat kursor di atas tautan */
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.love-icon-container {
+    position: relative;
+    color: #555;
+    font-size: 1.5em;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.love-icon-container:hover {
+    color: #ff6347;
+}
+
+.love-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #ff6347;
+    color: #fff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+.btn-konsultasi {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-konsultasi:hover {
+    background-color: #45a049;
+}
+
+/* HERO SECTION */
+/* Pengaturan Dasar Halaman */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f8f9fa; /* Warna latar sedikit abu-abu seperti contoh */
+    color: #212529;
+}
+
+/* WADAH UTAMA HERO SECTION */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 90vh;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px; /* Jarak antara teks dan gambar */
+    overflow: hidden; /* Mencegah grafis latar keluar dari section */
+    flex-wrap: wrap-reverse; /* Agar gambar di atas teks di layar kecil */
+}
+
+/* KOLOM KIRI (Teks dan Tombol) */
+/* KOLOM KIRI (Teks dan Tombol) */
+.hero-content {
+    flex: 1; 
+    min-width: 320px; 
+    max-width: 500px;
+    z-index: 2; 
+
+    /* TAMBAHKAN BARIS INI UNTUK MENAIKKAN TEKS */
+    transform: translateY(-50px);
+}
+
+.pre-header {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4CAF50; /* Warna hijau brand */
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    margin-top: 90px;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: #000;
+    margin-top: 10px;
+}
+
+.hero-content .description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #6c757d;
+    margin-top: 10px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px; /* Jarak antar tombol */
+    align-items: center;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+/* Tombol Umum */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px; /* Membuat bentuk pil */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+/* Tombol Utama (Lihat Layanan) */
+.btn-primary {
+    background-color: #4CAF50;
+    color: #fff;
+}
+.btn-primary:hover {
+    background-color: #45a049;
+    transform: translateY(-3px);
+}
+
+/* Tombol Kedua (Promo Kilat) */
+.btn-secondary {
+    background-color: #fff;
+    color: #4CAF50;
+    border: 2px solid #e0e0e0;
+}
+.btn-secondary:hover {
+    background-color: #f1f1f1;
+    border-color: #ccc;
+    transform: translateY(-3px);
+}
+
+/* KOLOM KANAN (Gambar) */
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    position: relative; /* Diperlukan untuk menampung grafis latar */
+    text-align: center;
+}
+
+
+
+/* Gambar Model */
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 300px; /* DIUBAH: Lebar maksimum kini lebih kecil */
+    position: relative;
+    text-align: center;
+    bottom: 10px; 
+}
+
+
+
+
+/* BAGIAN UMUM */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.why-us {
+    /* Aturan yang sudah ada */
+    padding: 800px 200px;
+    background: #fff;
+    
+    /* TAMBAHKAN BARIS INI UNTUK MENAIKKAN POSISI */
+    margin-top: -50px; 
+}
+
+/* Contoh: Membuat judul utama di tengah */
+.section-header h2 {
+    font-size: 2.5em;
+    font-weight: 700;
+    text-align: center; /* Membuat tulisan rata tengah */
+}
+
+.section-header p {
+    color: #777;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* WHY US SECTION */
+.why-us {
+    margin-top: 0; /* Membuat bagian atas kotak mepet ke atas */
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.why-us-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: #f9f9f9;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card .icon {
+    font-size: 2.5em;
+    color: #4CAF50;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: #666;
+}
+
+/* GAYA UNTUK CTA SECTION */
+.cta-section {
+    background: #333; /* Mengatur latar belakang */
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.cta-section h2 {
+    font-size: 2.1em;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+/* GANTI SEMUA KODE LAMA ANDA DENGAN YANG INI */
+
+/* === BAGIAN TOMBOL CTA YANG DISEMPURNAKAN === */
+
+/* Wadah untuk tombol */
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Agar rapi di layar kecil */
+}
+
+/* Gaya dasar untuk kedua tombol */
+.cta-buttons .btn {
+    text-decoration: none;
+    padding: 15px 35px; /* Padding dibuat lebih lapang */
+    font-size: 1em;
+    font-weight: 600; /* Teks sedikit lebih tebal */
+    text-align: center;
+    border-radius: 50px; /* Membuat bentuk pil yang modern */
+    cursor: pointer;
+    text-transform: uppercase; /* Membuat teks lebih tegas */
+    letter-spacing: 1px;
+    border: 2px solid transparent; /* Border transparan untuk menjaga ukuran tetap sama */
+    transition: all 0.3s ease-in-out; /* Transisi untuk semua properti */
+
+    /* Animasi saat tombol pertama kali muncul */
+    animation: buttonAppear 0.5s ease-out backwards;
+}
+
+/* Tombol kedua muncul sedikit lebih lambat */
+.cta-buttons .btn:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+/* Efek saat kursor menyentuh tombol */
+.cta-buttons .btn:hover {
+    transform: translateY(-4px); /* Efek 'terangkat' saat disentuh */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Bayangan yang lebih jelas */
+}
+
+/* Tombol Utama (Hijau) */
+.cta-buttons .btn-primary {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+.cta-buttons .btn-primary:hover {
+    background-color: #45a049;
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3); /* Bayangan dengan warna hijau */
+}
+
+/* Tombol Kedua (Garis Putih) */
+.cta-buttons .btn-secondary {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff; /* Border putih yang tegas */
+}
+
+.cta-buttons .btn-secondary:hover {
+    background-color: #fff;
+    color: #333; /* Warna teks berubah saat background jadi putih */
+}
+
+/* Keyframes untuk animasi muncul */
+@keyframes buttonAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Tombol Konsultasi di Header (DISAMAKAN DENGAN CTA) === */
+.btn-konsultasi {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 22px; /* Disesuaikan agar pas di header */
+    text-decoration: none;
+    font-size: 0.9em;  /* Ukuran font sedikit disesuaikan untuk header */
+    font-weight: 600;
+    text-align: center;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase; /* <<< DISAMAKAN */
+    letter-spacing: 1px;       /* <<< DISAMAKAN */
+    border: 2px solid transparent;
+    transition: all 0.3s ease-in-out;
+
+    /* Animasi saat tombol pertama kali muncul */
+    animation: buttonAppear 0.5s ease-out backwards; /* <<< DISAMAKAN */
+}
+
+.btn-konsultasi:hover {
+    background-color: #45a049;
+    transform: translateY(-4px); /* Efek 'terangkat' disamakan */
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3); /* Bayangan disamakan */
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: #bbb;
+    padding: 60px 20px 20px;
+}
+
+.footer-bottom {
+    text-align: center; /* Mengatur teks agar berada di tengah */
+    padding-top: 20px; /* Menambahkan jarak 20px di bagian atas */
+    border-top: 1px solid #444; /* Membuat garis pembatas di bagian atas */
+}
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+}
+
+.footer-column h3 {
+    color: #fff;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.footer-column p, .footer-column li {
+    font-size: 0.9em;
+    line-height: 1.8;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li:before {
+    content: "•";
+    color: #4CAF50;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+.footer-column .social-icons a {
+    color: #bbb;
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* GAYA UNTUK IKON MEDIA SOSIAL */
+.footer-column .social-icons a {
+    color: #bbb;
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Warna hover untuk Instagram */
+.footer-column .social-icons a:hover .fa-instagram {
+    color: #E1306C; /* Kode warna merah Instagram */
+}
+
+/* Warna hover untuk TikTok */
+.footer-column .social-icons a:hover .fa-tiktok {
+    color: #000000; /* Kode warna hitam TikTok */
+}
+
+/* Warna hover untuk WhatsApp */
+.footer-column .social-icons a:hover .fa-whatsapp {
+    color: #25D366; /* Kode warna hijau WhatsApp */
+}
+
+.footer-logo {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* GAYA MODAL OVERLAY (untuk semua modal) */
+.modal-overlay {
+    position: fixed; /* Tetap di posisi meskipun halaman di-scroll */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Latar belakang semi-transparan */
+    display: none; /* Awalnya tersembunyi */
+    justify-content: center; /* Membuat konten di tengah secara horizontal */
+    align-items: center;    /* Membuat konten di tengah secara vertikal */
+    z-index: 2000; /* Memastikan modal berada di atas elemen lain */
+    overflow-y: auto; /* Mengaktifkan scroll jika konten modal terlalu panjang */
+}
+
+/* GAYA KONTEN MODAL (untuk semua modal) */
+.modal-content {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px; /* Sesuaikan lebar maksimum modal */
+    margin: 30px; /* Memberikan sedikit ruang di tepi layar jika perlu scroll */
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* GAYA HEADER MODAL (untuk semua modal) */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+}
+
+.modal-header h3 {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 0;
+}
+
+.modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 2em;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.modal-close-btn:hover {
+    color: #333;
+}
+
+/* GAYA MODAL UMUM */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Latar belakang semi-transparan */
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-header h3 {
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.modal-close-btn {
+    background: none;
+    border: none;
+    font-size: 2em;
+    cursor: pointer;
+    color: #999;
+}
+
+.modal-close-btn:hover {
+    color: #333;
+}
+
+/* GAYA MODAL FAVORIT */
+.modal-body .favorite-item {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 0;
+    border-bottom: 1px solid #f4f4f4;
+}
+
+.modal-body .favorite-item:last-child {
+    border-bottom: none;
+}
+
+.modal-body .favorite-item .item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.modal-body .favorite-item h4 {
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 0;
+}
+
+.modal-body .favorite-item .item-description {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.modal-body .favorite-item .item-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-body .favorite-item .price {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #333;
+}
+
+.modal-body .favorite-item .btn-pesan {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.modal-body .favorite-item .btn-pesan:hover {
+    background-color: #45a049;
+}
+
+.modal-body .favorite-item .btn-love-modal {
+    background: none;
+    border: none;
+    color: #ff6347;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+/* GAYA MODAL FORMULIR */
+#order-modal .modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px;
+    animation: fadeIn 0.3s ease-out;
+}
+
+#order-modal .modal-header h3 {
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+#order-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 0.9em;
+}
+
+#order-form input,
+#order-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+#order-form textarea {
+    resize: none;
+    background-color: #f8f8f8;
+}
+
+#order-form input:disabled,
+#order-form textarea:disabled {
+    background-color: #f8f8f8;
+    color: #555;
+    cursor: not-allowed;
+}
+
+#order-form button[type="submit"] {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px;
+    font-size: 1.1em;
+    font-weight: 600;
+    background-color: #333;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+}
+
+#order-form button[type="submit"]:hover {
+    background-color: #555;
+}
+
+/* GAYA MODAL KONFIRMASI */
+#confirmation-message {
+    text-align: center;
+}
+
+#confirmation-message h4 {
+    font-size: 1em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+#confirmation-message p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+#unique-code {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #4CAF50;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    display: block;
+    margin: 15px auto;
+}
+
+#whatsapp-link {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+
+#whatsapp-link:hover {
+    background-color: #555;
+}
+
+/* Pengaturan Dasar Halaman */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f8f9fa; /* Warna latar sedikit abu-abu seperti contoh */
+    color: #212529;
+}
+
+
+
+
+
+
+/* 1. GAYA DASAR (UNTUK HP / MOBILE-FIRST) */
+/* CSS ini berlaku untuk semua ukuran layar kecuali diubah oleh media query. */
+
+.container {
+    display: flex;
+    flex-direction: column; /* Menumpuk konten ke bawah pada HP */
+}
+
+.konten-utama {
+    order: 1; /* Urutan pertama */
+}
+
+.sidebar {
+    order: 2; /* Urutan kedua */
+    background-color: #f0f0f0;
+}
+
+
+/* 2. GAYA UNTUK TABLET (dan lebih besar) */
+/* Aturan ini aktif jika lebar layar minimal 768px. */
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row; /* Konten dan sidebar menjadi berdampingan */
+    }
+
+    .konten-utama {
+        flex: 3; /* Mengambil 3 bagian ruang */
+    }
+    
+    .sidebar {
+        flex: 1; /* Mengambil 1 bagian ruang */
+    }
+}
+
+
+/* 3. GAYA UNTUK DESKTOP (dan lebih besar) */
+/* Aturan ini aktif jika lebar layar minimal 1024px. */
+
+@media (min-width: 1024px) {
+    body {
+        font-size: 18px; /* Membuat font sedikit lebih besar di desktop */
+    }
+    
+    .container {
+        max-width: 1200px; /* Memberi batas lebar maksimal agar tidak terlalu lebar */
+        margin: 0 auto;   /* Menengahkan layout di layar besar */
+    }
+}
